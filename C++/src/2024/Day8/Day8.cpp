@@ -40,7 +40,7 @@ std::string AoCSolution_2024_8::PartOne()
                 // Calculate distance
                 
                 auto distance = std::make_pair<int8_t, int8_t>(antenna.first - secondAntenna.first, antenna.second - secondAntenna.second);
-                auto antinodePosition = std::make_pair<int8_t, int8_t>(antenna.first + distance.first, antenna.second + distance.second);
+                auto antinodePosition = std::make_pair<uint8_t, uint8_t>(antenna.first + distance.first, antenna.second + distance.second);
                 
                 if(antinodePosition.second >= 0 && antinodePosition.second < m_input.size() && antinodePosition.first >= 0 && antinodePosition.first < m_input.at(antinodePosition.second).size() &&
                     std::find(antinodePositions.begin(), antinodePositions.end(), antinodePosition) == antinodePositions.end())
@@ -92,7 +92,7 @@ std::string AoCSolution_2024_8::PartTwo()
                 // Calculate distance
                 
                 auto distance = std::make_pair<int8_t, int8_t>(antenna.first - secondAntenna.first, antenna.second - secondAntenna.second);
-                auto antinodePosition = std::make_pair<int8_t, int8_t>(antenna.first + distance.first, antenna.second + distance.second);
+                auto antinodePosition = std::make_pair<uint8_t, uint8_t>(antenna.first + distance.first, antenna.second + distance.second);
 
                 bool insideGrid = true;
                 while(insideGrid)
