@@ -262,3 +262,5 @@ std::string AoCSolution_2024_14::PartTwo()
 
     return std::to_string(highestNeighbourCountSecondsUsed);
 }
+
+AOC_REGISTER(2024, 14, AoCSolution_2024_14);

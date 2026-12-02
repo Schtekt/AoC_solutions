@@ -110,3 +110,5 @@ std::string AoCSolution_2024_13::PartTwo()
     }
     return std::to_string(tokens);
 }
+
+AOC_REGISTER(2024, 13, AoCSolution_2024_13);

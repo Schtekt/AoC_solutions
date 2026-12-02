@@ -228,3 +228,5 @@ std::string AoCSolution_2024_12::PartTwo()
     }
     return std::to_string(totalPrice);
 }
+
+AOC_REGISTER(2024, 12, AoCSolution_2024_12);

@@ -159,3 +159,5 @@ std::string AoCSolution_2023_2::PartTwo()
     }
     return std::to_string(sum);
 }
+
+AOC_REGISTER(2023, 2, AoCSolution_2023_2);

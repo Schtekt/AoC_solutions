@@ -84,3 +84,5 @@ std::string AoCSolution_2023_6::PartTwo()
     auto timeHeldMs_2 = halfRaceTime - std::sqrt(std::pow(halfRaceTime, 2) - race.recordDistance);
     return std::to_string(static_cast<size_t>(std::floor(timeHeldMs_1 - timeHeldMs_2)));
 }
+
+AOC_REGISTER(2023, 6, AoCSolution_2023_6);

@@ -118,3 +118,5 @@ std::string AoCSolution_2024_8::PartTwo()
 
     return std::to_string(antinodePositions.size());
 }
+
+AOC_REGISTER(2024, 8, AoCSolution_2024_8);

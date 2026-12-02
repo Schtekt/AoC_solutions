@@ -151,3 +151,5 @@ std::string AoCSolution_2024_9::PartTwo()
 
     return std::to_string(calculateChecksum(compressedFileSystem1));
 }
+
+AOC_REGISTER(2024, 9, AoCSolution_2024_9);

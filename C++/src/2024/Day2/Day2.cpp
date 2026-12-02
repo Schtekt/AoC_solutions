@@ -111,3 +111,5 @@ std::string AoCSolution_2024_2::PartTwo()
 
     return std::to_string(numSafeReports);
 }
+
+AOC_REGISTER(2024, 2, AoCSolution_2024_2);
