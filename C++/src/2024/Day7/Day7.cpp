@@ -1,4 +1,5 @@
 #include "Day7.h"
+#include <cmath>
 #include <cinttypes>
 #include <sstream>
 

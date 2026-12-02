@@ -176,7 +176,7 @@ bool attemptWideMove(MapInfo& info, std::vector<WallPositionVec::iterator>& affe
         }
     }
 
-    for(auto& boxIt = info.boxPositions.begin(); boxIt != info.boxPositions.end(); boxIt++)
+    for(auto boxIt = info.boxPositions.begin(); boxIt != info.boxPositions.end(); boxIt++)
     {
         Pos boxPos = *boxIt;
         Pos leftPartOfBoxPos = boxPos;

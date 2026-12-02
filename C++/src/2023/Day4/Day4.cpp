@@ -1,4 +1,5 @@
 #include "Day4.h"
+#include <cmath>
 #include <sstream>
 
 AoCSolution_2023_4::AoCSolution_2023_4()
