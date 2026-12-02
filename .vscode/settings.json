@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/C++",
+    "cmake.useCMakePresets": "always",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/C++/compile_commands.json",
+    "C_Cpp.default.cppStandard": "c++23"
+}
